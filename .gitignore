@@ -20,3 +20,6 @@ pnpm-debug.log*
 
 # Astro
 .astro/
+
+# Research statement LaTeX source: kept local only, never pushed to GitHub
+research-statement/
