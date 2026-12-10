@@ -96,8 +96,8 @@ a:focus-visible {outline:2px solid var(--academic-link);outline-offset:4px;}
 .profile-resources>.resource-link {min-height:44px;}
 
 a.cv-download-placeholder, .rs-pdf-download {cursor:pointer;opacity:1;color:var(--academic-link);}
-.academic-home .resource-group a.rs-pdf-download {color:var(--academic-link);text-decoration:none;}
-.resource-group a.rs-pdf-download:hover {background:#e5eef7;}
+.academic-home .resource-group a.cv-pdf-placeholder {cursor:pointer;color:var(--academic-link);text-decoration:none;}
+.resource-group a.cv-pdf-placeholder:hover {background:#e5eef7;}
 
 .academic-sidebar .sidebar-bio {margin-bottom:25px;}
 .sidebar-bio .sidebar-location {color:var(--academic-muted);font-size:.8rem;}
